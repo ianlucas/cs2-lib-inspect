@@ -39,7 +39,7 @@
         "@ianlucas/cs2-lib": "^9.11.0",
         "@protobuf-ts/plugin": "^2.11.1",
         "@total-typescript/tsconfig": "^1.0.4",
-        "prettier": "^3.10.1",
+        "prettier": "^3.10.2",
         "typedoc": "^0.28.20",
         "typescript": "^6.0.3",
         "vitest": "^5.1.2"
